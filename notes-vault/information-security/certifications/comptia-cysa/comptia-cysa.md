@@ -5,7 +5,7 @@ tags:
   - index
   - certification
 date: 2024-09-02 16:59:57 -0500
-updated: 2026-11-16 23:23:06 +0530
+updated: 2026-11-24 22:15:44 +0530
 ---
  
 ### Operating Environment
@@ -44,8 +44,10 @@ updated: 2026-11-16 23:23:06 +0530
 	- [[identity-and-access-management-iam|Identity and Access Management (IAM)]]
 	- [[federated-identity|Federated Identity]]
 	- [[privileged-access-management-pam|Privileged Access Management (PAM)]]
+- Data Protection and Encryption
 
 
 
 
 
+  

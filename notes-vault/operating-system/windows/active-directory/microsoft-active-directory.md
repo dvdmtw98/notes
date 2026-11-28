@@ -7,7 +7,7 @@ tags:
   - active-directory
   - security
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-11-19 22:49:11 +0530
+updated: 2026-11-24 16:26:59 +0530
 ---
 
 Active Directory is an *identity* management system.  
