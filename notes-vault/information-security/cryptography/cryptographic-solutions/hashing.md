@@ -5,7 +5,7 @@ tags:
   - data
   - cryptography
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-02-06 12:21:28 -0600
+updated: 2026-12-08 23:27:08 +0530
 ---
 
 ### Hash Functions
@@ -40,7 +40,8 @@ When used its paired with other algorithms (HMAC-MD5, HMAC-SHA1, HMAC-SHA256)
 ---
 
 ### Digital Signature
-A hash of the message to be send that is signed using the senders private key
+Utilize asymmetric keys in reverse, to achieve: authentication and integrity.  
+A hash of the message to be send that is signed using the senders private key.  
 
 For creating Digital Signature's the following algorithms are used:  
 Digital Security Algorithm (DSA)  

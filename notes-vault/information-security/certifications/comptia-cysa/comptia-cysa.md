@@ -5,7 +5,7 @@ tags:
   - index
   - certification
 date: 2024-09-02 16:59:57 -0500
-updated: 2026-11-24 22:15:44 +0530
+updated: 2026-12-12 19:16:59 +0530
 ---
  
 ### Operating Environment
@@ -45,9 +45,59 @@ updated: 2026-11-24 22:15:44 +0530
 	- [[federated-identity|Federated Identity]]
 	- [[privileged-access-management-pam|Privileged Access Management (PAM)]]
 - Data Protection and Encryption
+	* [[data-states-and-types|Data States & Types]]
+	* [[data-loss-prevention-dlp|Data Loss Prevention (DLP)]]
+	* [[data-protection-techniques|Data Protection Techniques]]
+	- [[email-security|Email Security]]
+	* [[data-classification|Data Classification]]
+	* [[data-ownership|Data Ownership]]
+
+### Detection and Analysis
+
+- Indicators of Compromise (IOC)
+	- [[indicators-of-compromise-ioc|Indicators of Compromise (IoC)]]
+	- [[cyber-threat-intelligence-cti|Cyber Threat Intelligence (CTI)]]
+	- [[cyber-threat-intel-lifecycle|Cyber Threat Intel (CTI) Lifecycle]]
 
 
 
 
 
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Incident Response
+
+Section 27
+
+### Reporting and Communication
+
+Section 41

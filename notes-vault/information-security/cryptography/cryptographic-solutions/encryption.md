@@ -4,39 +4,43 @@ tags:
   - security
   - cryptography
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-01-28 14:15:56 -0600
+updated: 2026-12-08 23:37:53 +0530
 ---
+
+The process of taking readable data, plaintext and transforming it into an unreadable format called ciphertext, using an algorithm and a key.  
+Encryption is reversible using the correct key.  
+Its primary purpose is confidentiality.  
 
 ## Key-based Classification
 
-### Symmetric Algorithm (Private Key)
-Algorithm in which both sender and the receiver must know the same shared secret  
-Same key is used to encrypt and decrypt data  
+### Symmetric Algorithm
+Algorithm in which both sender and the receiver must know the same shared secret.  
+Same key is used to encrypt and decrypt data.  
 
 **Advantage**  
-100-1000x times faster than a similar size asymmetric encryption algorithm  
+100-1000x times faster than a similar size asymmetric encryption algorithm.  
 
 **Disadvantage**  
-Need a secure way to distribute the private key with other parties  
-Non-reputation not guaranteed (Same key can be used by multiple users)  
+Need a secure way to distribute the private key with other parties.  
+Non-reputation not guaranteed (Same key can be used by multiple users).  
 
 #### Data Encryption Standard (DES)
-Algorithm which breaks the input into 64-bit blocks and uses 16 rounds of transposition and substitution to create ciphertext  
-Has an effective key strength of only 56-bits (8-bits are used for parity)  
+Algorithm which breaks the input into 64-bit blocks and uses 16 rounds of transposition and substitution to create ciphertext.  
+Has an effective key strength of only 56-bits (8-bits are used for parity).  
 
 #### Triple DES (3DES)
 Algorithm which uses three separate symmetric keys to encrypt, decrypt then encrypt the plaintext into ciphertext in order to increase the strength of DES  
 
-Encrypt data using 1st key then decrypt data using 2nd key (This cases the data to become even more scrambled) then encrypt the result using the 3rd key  
-We end up with a algorithm that has a key length of 112-bits
+Encrypt data using 1st key then decrypt data using 2nd key (This cases the data to become even more scrambled) then encrypt the result using the 3rd key.  
+We end up with a algorithm that has a key length of 112-bits.
 
 #### International Data Encryption Algorithm (IDEA)
-Symmetric block cipher which uses 64-bit blocks to encrypt the data  
-Has a key length of 128-bits
+Symmetric block cipher which uses 64-bit blocks to encrypt the data.  
+Has a key length of 128-bits.
 
 #### Advanced Encryption Standard (AES)
-Symmetric block cipher that uses 128-bit, 192-bit, 256-bit blocks and a matching encryption key size to encrypt plaintext into ciphertext  
-Used by US Government to protect sensitive but unclassified information
+Symmetric block cipher that uses 128-bit, 192-bit, 256-bit blocks and a matching encryption key size to encrypt plaintext into ciphertext.  
+Used by US Government to protect sensitive but unclassified information.
 
 #### Blowfish
 Symmetric block cipher that uses 64-bit blocks and a variable length (32-bit to 448-bit) encryption key to encrypt plaintext into ciphertext
@@ -51,10 +55,14 @@ RC1 (Never Released), RC2 (Weak), RC3 (Cracked before release)
 **RC4**: Stream cipher. Uses a variable key size from 40-bits to 2048-bits used in SSL and WEP
 **RC5**: Block cipher that uses key sizes up to 2048-bits  
 **RC6**: Block cipher that was introduced as replacement for DES
-### Asymmetric Algorithm (Public Key)
-Uses two different keys (One for encryption and the other for decryption)  
+
+#### ChaCha20
+ A modern stream cipher used in TLS 1.3 as an alternative to AES when hardware AES acceleration isn’t available.  
+
+### Asymmetric Algorithm
+Uses two different keys (One for encryption and the other for decryption).  
 e.g. Diffie-Hellman, RSA, Elliptic Curve Cryptography (ECC)  
-Key distribution is not a problem  
+Key distribution is not a problem.  
 
 **Confidentiality**  
 Bob wants to send message to Alice  
@@ -98,8 +106,9 @@ Uses a different key for each portion of the key establishment process inside Di
 **Elliptic Curve Digital Signature Algorithm (ECDSA)**  
 Used as a public key encryption algorithm by the US Government in their digital signature
 
-### Hybrid Implementation
+### Hybrid Algorithm
 Utilizes asymmetric encryption to securely transfer a private key that can be used with symmetric encryption
+
 
 ---
 
@@ -119,10 +128,6 @@ Can be easily implemented using software
 ---
 
 ## Public Key Infrastructure (PKI)
-System the creates the asymmetrical key pairs that are used for encryption and decryption
+System the creates the asymmetrical key pairs that are used for encryption and decryption.  
 
-#### Certificate Authority
-Issues digital certificates and keeps the level of trust between all of the certificate authorities around the world
-
-#### Key Escrow
-Process where cryptographic keys are stored in a secure, third-party location
+[[digital-certificate|Digital Certificate]]

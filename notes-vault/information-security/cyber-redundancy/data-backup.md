@@ -5,7 +5,7 @@ tags:
   - data
   - redundancy
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-02-22 14:22:55 -0600
+updated: 2026-12-08 23:03:04 +0530
 ---
 
 The process of creating duplicate copies of digital information to protect against data loss, corruption or unavailability
@@ -24,8 +24,8 @@ Data Change Frequency also needs to be considered
 
 #### [[encryption|Encryption]]
 
-##### [[data-states-and-types#Data at Rest|Data at Rest]] Encryption
-##### [[data-states-and-types#Data in Motion|Data in Motion]] Encryption
+[[data-states-and-types#Data at Rest|Data at Rest]] Encryption  
+[[data-states-and-types#Data in Motion|Data in Motion]] Encryption
 
 ---
 

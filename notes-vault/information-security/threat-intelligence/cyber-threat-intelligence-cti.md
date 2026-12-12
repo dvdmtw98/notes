@@ -7,7 +7,7 @@ tags:
   - threat
   - intelligence
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-05-19 23:25:50 +0530
+updated: 2026-12-12 19:49:15 +0530
 ---
 
 ### Security Intelligence
@@ -29,56 +29,7 @@ List of known bad indicators.
 Provides us with tactical level information. Can be monitored using security tools.  
 e.g. IOCs, Domain Names, IP Addresses, Hashes
 
-### Cyber Threat Intel (CTI) Lifecycle
-
-![[cti-lifecycle.png|360]]
-
-#### Planning & Direction (Requirements)
-Deciding the objectives and **goals** of the threat intel gathering effort.  
-e.g. Systems to be protected, source of data and intel to use, tools and resources required, etc.
-
-#### Collection
-Gather the required data from different sources.  
-SIEM is used to store the collected data.  
-
-#### Processing
-Data collected from different sources use different structures and are not correlated. Normalize the data for later analysis.  
-
-#### Analysis
-Derive insights from the information based on the use cases decided during  the planning phase.  
-Due to the large volume of data may utilize automated analysis, AI and ML.  
-e.g. Defining action plan to avert an attack, strengthening security controls, etc.
-
-#### Dissemination
-Publishing information produced by analysts to consumers who need to act on the insights developed.  
-Different organizational stakeholders will consume the intelligence in different ways.
-
-**Strategic Intel**  
-High-level intel that looks into the organizations threat landscape.  
-Information that is useful on the timescale of weeks, and months.  
-Often presented as a report to executives or a PPT presented to a large group.
-
-**Operational Intel**  
-Looks into the day-to-day priority of managers and specialist.  
-Often put out in the form of a checklist.  
-
-**Tactical Intel**  
-Real-time decisions made by staff as they encounter different alerts.  
-e.g. Alerts/Incidents that are generated when working in a SOC.  
-
-#### Feedback
-Use the feedback provided by the various stakeholders to improve the collection, analysis, and dissemination of information by reviewing current inputs and outputs.  
-
-**Lessons Learned**: What went wrong and how can it be improved.  
-**Measurable Success**: Metrics for success/failure.  
-**Evolving Threat Landscape**: Shifting collection based on current landscape.  
-
----
-
-### Intelligence Sources
-This information is used during the collection & processing phase of the CTI lifecycle to determine which intelligence will be used.
-
-#### Properties
+### CTI Properties
 
 **Timeliness**  
 Ensures an intelligence source is up-to-date.  
@@ -93,31 +44,25 @@ Ensuring an intelligence source produces effective results.
 Ensuring an intelligence source produces qualified statements about reliability.  
 e.g. Admiralty Scale (Source - A to F, Information Content - 1 to 6)
 
-#### Types
+### CTI Types
 
-**Proprietary**  
-A commercial service offering, where access to updates and research is subject to subscription fee.  
-e.g. Fireye
-
-**Closed-Source**  
+#### Closed-Source
 Data derived from the providers own research and analysis efforts.  
 This could include data from honeynets that they operate, information mined from their customers systems.  
-e.g. Mandiant  
+Generally higher confidence and contains more context.  
+e.g. Mandiant, Recorded Future  
 
-**Open-Source**  
-Data  that’s available without subscription, which may include threat feeds, reputation lists, and malware signature databases.  
+#### Open-Source
+Data that’s available without subscription, which may include threat feeds, reputation lists, and malware signature databases.  
+Free by generally lower confidence.  
 e.g. US-CERT, UK NCSC, AT&T Security (OTX), MISP, Spamhaus, VirusTotal  
 
-**Open-Source Intelligence (OSINT)**  
-A method of obtaining information a person or organization through public records, websites, and social media.  
+### Threat Intelligence Platform (TIP)
 
----
+#### MISP
+The leading open-source threat intelligence platform (TIP) that can be run in a local environment or connected to public MISP instances maintained by the security community.  
 
-### Information Sharing and Analysis Center (ISAC)
-A not-for-profit group set up to share sector-specific threat intelligence and security best practices amongst its members.  
+![[misp-workflow.png|640]]
 
-Critical Infrastructure (ICS, SCADA, Embedded Systems)  
-Government (State, Local, Tribal and Territorial Government)  
-Healthcare (Patient Records)  
-Financial (Prevent frauds and Extortion)  
-Aviation (Fraud, Terrorism, Service Disruptions, and Unsafe Operations)
+#### OpenCTI
+A newer open-source IP with a strong focus on structured, graph-based threat intelligence.  

@@ -4,7 +4,7 @@ tags:
   - security
   - cryptography
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-10-06 09:10:46 -0500
+updated: 2026-12-08 23:09:56 +0530
 ---
 
 RSA stands for Rivest-Shamir-Adleman (Name of the Creators of the algorithm)
@@ -53,7 +53,7 @@ $$d = \frac{((60 \times 8) + 1)}{13} = 37$$
 
 (d, n) = Private Key = (37, 60)
 
-#### Encryption and Decryption
+#### RSA Encryption and Decryption
 [[modular-exponentiation|Modular Exponentiation]]
 
 | Encryption                                                                            | Decryption                                                                                 |
