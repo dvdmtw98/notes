@@ -1,15 +1,19 @@
 ---
-title: Simple Network Management Protocol (SNMP)
+title: Simple Network Management Protocol
+aliases:
+  - SNMP
 tags:
   - security
   - protocol
   - management
   - networking
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-01-28 14:15:56 -0600
+updated: 2026-12-13 22:35:35 +0530
 ---
 
-Protocol for collecting and organizing information about <u>managed devices</u> on IP networks and for modifying that information to change device behavior
+Protocol used to monitor and manage network devices.  
+It allows us to collect information about <u>managed devices</u> on the network.  
+It can also modify that information to change device behavior.  
 
 ### Managed Device
 Devices that can communicate with <u>SNMP manager</u>  
@@ -43,8 +47,8 @@ Will require more bandwidth as all data of the device is being sent
 ### SNMP Versions
 
 #### SNMP v1 and v2
-SNMP v1 and v2 used community strings to give them access to the device as their security mechanism  
-This information was sent in plain text making it insecure
+SNMP v1 and v2 used community strings to give them access to the device as their security mechanism.  
+This information was sent in plain text making it insecure.  
 
 #### SNMP v3
 Integrity: Hash all the messages  

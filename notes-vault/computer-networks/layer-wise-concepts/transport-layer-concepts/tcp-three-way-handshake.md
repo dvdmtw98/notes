@@ -5,18 +5,18 @@ tags:
   - protocol
   - tcp
 date: 2024-01-28 14:15:56 -0600
-updated: 2025-01-22 19:51:59 -0600
+updated: 2026-12-12 23:37:46 +0530
 ---
 
-Three Way Handshake is used to share information between the client and server to synchronize the parameters that are going to be used in the connection  
+Three Way Handshake is used to share information between the client and server to synchronize the parameters that are going to be used in the connection.  
 [[transmission-control-protocol-tcp#TCP Sequence Numbers|Sequence Numbers]]
 
 ![[three-way-handshake.png|450]]
 
 ### TCP Header 
 
-TCP Header without any of the options is 20 bytes (10 mandatory fields)  
-The options are only shared between the client and server during the initial Handshake
+TCP Header without any of the options is 20 bytes (10 mandatory fields).  
+The options are only shared between the client and server during the initial Handshake.  
 
 #### TCP Flags
 
@@ -29,6 +29,6 @@ The options are only shared between the client and server during the initial Han
 | PSH (Push)            | Informs to process the data with priority                 |
 | URG (Urgent)          | Packets to be processed immediately                       |
 
-The RST flag will be send if client makes a request to a server that is not accepting any new connection  
-PSH increases the priority of the transmitted data  
+The RST flag will be send if client makes a request to a server that is not accepting any new connection.  
+PSH increases the priority of the transmitted data.  
 URG on the other hand causes packets that are already in the queue to be ignored (The URG packets need to be processed immediately)

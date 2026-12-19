@@ -5,7 +5,7 @@ tags:
   - index
   - certification
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-10-26 23:11:40 +0530
+updated: 2026-12-12 23:32:44 +0530
 ---
 
 #### Fundamentals of Security

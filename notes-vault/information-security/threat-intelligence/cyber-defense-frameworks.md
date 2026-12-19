@@ -5,7 +5,7 @@ tags:
   - framework
   - soc
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-10-04 20:07:20 +0530
+updated: 2026-12-12 23:23:01 +0530
 ---
 
 #### Security Frameworks  
@@ -27,7 +27,7 @@ Components: Setting Goals, Setting Guidelines, Implementing Processes, Monitorin
 
 **Command & Control (C2)**: The weaponized code establishes an outbound channel to a remote server that can then be used to control the remote access tool and possibly download additional tools to progress the attack
 
-**Actions on Objective**: The attacker typically uses the access he has achieved to covertly collect information from the target systems and transfer it to a remote system (data exfiltration) or achieve other goals and motives
+**Actions on Objective**: The attacker typically uses the access he has achieved to covertly collect information from the target systems and transfer it to a remote system (data exfiltration) or achieve other goals and motives (lateral movement).
 
 Main focus of Framework: Malware Delivery and Network Security  
 Does not detect: Insider Attacks  
@@ -38,9 +38,17 @@ Does not detect: Insider Attacks
 
 ![[unified-kill-chain.png|600]]
 
-Phase 1: In - Attacker tried to establish a initial foothold - Make of the 1st 9 stages  
-Phase 2: Through - Attack seeks to gain additional privileges -  Covers Stages 9 to 14  
-Phase 3: Out - Action of Objective of Attack - Covers Stages 15 to 18
+Phase 1: In  
+Attacker tried to establish a initial foothold  
+Make of the 1st 9 stages  
+
+Phase 2: Through  
+Attack seeks to gain additional privileges  
+Covers Stages 9 to 14  
+
+Phase 3: Out  
+Action of Objective of Attack  
+Covers Stages 15 to 18
 
 ### Diamond Model of Intrusion Analysis
 

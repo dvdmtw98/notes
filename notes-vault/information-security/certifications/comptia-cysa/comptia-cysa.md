@@ -5,7 +5,7 @@ tags:
   - index
   - certification
 date: 2024-09-02 16:59:57 -0500
-updated: 2026-12-12 19:16:59 +0530
+updated: 2026-12-13 22:38:24 +0530
 ---
  
 ### Operating Environment
@@ -58,6 +58,18 @@ updated: 2026-12-12 19:16:59 +0530
 	- [[indicators-of-compromise-ioc|Indicators of Compromise (IoC)]]
 	- [[cyber-threat-intelligence-cti|Cyber Threat Intelligence (CTI)]]
 	- [[cyber-threat-intel-lifecycle|Cyber Threat Intel (CTI) Lifecycle]]
+- Network-Related IOC
+	- [[cyber-defense-frameworks|Cyber Defense Framework]]
+	- [[netflow|NetFlow]]
+	- [[denial-of-service-dos-attack|Denial of Service (DoS) Attack]]
+	- [[mitm-man-in-the-middle-attack|Man-in-the-Middle (MitM) Attack]]
+	* [[dns-attacks|Domain Name System (DNS) Attacks]]
+	* [[network-access-control-nac|Network Access Control (NAC)]]
+	* [[service-enumeration|Service Enumeration]]
+	- [[simple-network-management-protocol-snmp|Simple Network Management Protocol (SNMP)]]
+
+
+
 
 
 

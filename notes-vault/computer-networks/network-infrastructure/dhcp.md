@@ -6,7 +6,7 @@ tags:
   - networking
   - protocol
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-01-06 22:16:29 +0530
+updated: 2026-12-12 23:42:56 +0530
 ---
 
 Stands for Dynamic Host Configuration Protocol.  
@@ -24,6 +24,8 @@ The offer message is sent as broadcast message on the network.
 
 Client accepts the "DHCP Offer" by replying with a "DHCP Request" message.  
 DHCP server assigns client the IP address and sends a "DHCP Ack" message finalizing the IP Address Lease.
+
+![[dhcp-sample-logs.png|640]]
 
 Mnemonic: DORA
 

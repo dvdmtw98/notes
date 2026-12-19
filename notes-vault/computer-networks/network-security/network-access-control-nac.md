@@ -1,16 +1,18 @@
 ---
 title: Network Access Control (NAC)
+aliases:
+  - NAC
 tags:
   - security
   - networking
   - access
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-01-28 14:15:56 -0600
+updated: 2026-12-12 23:46:13 +0530
 ---
 
-Scans devices for their security status before granting network access  
-Safeguards against both known and unknown devices  
-It can be provided as a software or hardware solution  
+Scans devices for their security status before granting network access.  
+Safeguards against both known and unknown devices.  
+It can be provided as a software or hardware solution.  
 [[port-security#IEEE 802.1x Protocol|IEEE 802.1x Protocol]]
 
 Time-based, Location-based, Role-based NAC can also be implemented

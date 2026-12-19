@@ -3,10 +3,9 @@ title: DNS Attacks
 tags:
   - security
   - networking
-  - protocol
   - attack
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-01-16 22:27:55 +0530
+updated: 2026-12-12 23:38:38 +0530
 ---
 
 ### DNS Issues

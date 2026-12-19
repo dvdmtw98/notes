@@ -6,11 +6,11 @@ tags:
   - intelligence
   - malware
 date: 2024-04-26 19:05:35 -0500
-updated: 2024-04-26 22:57:51 -0500
+updated: 2026-12-13 22:48:06 +0530
 ---
 
-YARA (Yet Another Ridiculous Acronym) is a toolkit that enables malware researches to identify and classify malware samples  
-Using YARA rules we can look for string (patterns) in files  
+YARA (Yet Another Ridiculous Acronym) is a toolkit that enables malware researches to identify and classify malware samples.  
+Using YARA rules we can look for string (patterns) in files.  
 
 ### YARA Rule Sections
 

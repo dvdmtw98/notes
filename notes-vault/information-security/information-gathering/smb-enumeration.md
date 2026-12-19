@@ -5,7 +5,7 @@ tags:
   - enumeration
   - smb
 date: 2024-01-28 14:15:56 -0600
-updated: 2024-01-28 14:15:56 -0600
+updated: 2026-12-13 22:26:29 +0530
 ---
 
 #### SMB Access
@@ -20,7 +20,7 @@ smbclient //<ip-address>/<share-name>
 smbget -R smb:/<ip-address>/anonymous
 ```
 
-#### Enumeration
+#### SMB Enumeration
 
 ```bash
 # Enumerate SMB 
