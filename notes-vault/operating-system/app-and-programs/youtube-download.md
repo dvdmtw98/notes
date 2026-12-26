@@ -5,7 +5,7 @@ tags:
   - automation
   - command
 date: 2025-03-27 15:01:58 -0500
-updated: 2025-05-05 15:07:56 -0500
+updated: 2026-12-25 11:15:45 +0530
 ---
 
 ### Thumbnails
@@ -23,8 +23,9 @@ yt-dlp -f bestvideo `
 	--download-sections "*00:01:30-00:01:31" `
 	-o "%(playlist_title)s/%(title)s.%(ext)s" "<playlist_url>" `
 	--exec "ffmpeg -i {} -frames:v 1 -q:v 2 '{}.jpg' && rm '{}'"
-
 ```
+
+When using the command on CMD `{}` does not have to be escaped using `''`.  
 
 ### Subtitles
 

@@ -1,12 +1,14 @@
 ---
 title: Azure Active Directory (AAD)
+aliases:
+  - Entra ID
 tags:
   - azure
   - cloud
   - security
   - active-directory
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-11-15 23:18:03 +0530
+updated: 2026-12-20 22:59:19 +0530
 ---
 
 Enterprise Identity and Access Management service  

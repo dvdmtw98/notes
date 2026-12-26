@@ -5,7 +5,7 @@ tags:
   - windows
   - index
 date: 2024-01-28 14:15:56 -0600
-updated: 2026-11-20 22:16:00 +0530
+updated: 2026-12-20 22:10:50 +0530
 ---
 
 ### Table of Content
@@ -31,12 +31,12 @@ updated: 2026-11-20 22:16:00 +0530
 	* [[windows-tweaks|Windows Tweaks]]
 * **Windows Misc. Stuff**
 	* [[windows-shortcuts|Windows Shortcuts]]
-	* [[microsoft-active-directory|Active Directory]]
 	* [[ntfs-alternative-file-stream|NTFS Alternative File Stream]]
+	* [[windows-server-roles|Windows Server Roles]]
 
 **SCCM (Security Center Configuration Manager)**  
-Windows-centric Endpoint Management tool  
-Typically configured on an on-prem Windows Server device  
+Windows-centric Endpoint Management tool.  
+Typically configured on an on-prem Windows Server device.  
 Renamed to Microsoft Endpoint Configuration Manager (MECM)
 
 ### Miscellaneous Points
